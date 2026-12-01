@@ -3,6 +3,7 @@
 An imagined architectural sanctuary in the Western Ghats, rendered as a fully procedural interactive 3D diorama.
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-black?logo=vercel)](https://monsoon-shrine-3d-i2ai3rcgj-devtechedge1.vercel.app)
+[![CI](https://github.com/devtechedge/monsoon-shrine-3d/actions/workflows/ci.yml/badge.svg)](https://github.com/devtechedge/monsoon-shrine-3d/actions/workflows/ci.yml)
 [![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=next.js)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?logo=typescript)](https://www.typescriptlang.org/)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
