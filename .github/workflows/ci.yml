@@ -15,6 +15,33 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      # lint
       - run: npm run lint
+      # app typecheck
       - run: npm run typecheck
-      - run: npm run build
+      # separate test typecheck
+      - run: npm run test:typecheck
+      # unit tests
+      - run: npm run test
+      # production build + e2e (playwright builds first)
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:e2e
+      # report upload on failure
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: test-results
+          path: |
+            test-results
+            playwright-report
+          retention-days: 7
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm audit --omit=dev --audit-level=high

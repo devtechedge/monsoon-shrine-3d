@@ -1,4 +1,4 @@
-# PROJECT: MONSOON SHRINE — IMMERSIVE 3D ARCHITECTURAL DIORAMA
+# PROJECT: MONSOON SHRINE - IMMERSIVE 3D ARCHITECTURAL DIORAMA
 
 ## YOUR ROLE
 
@@ -184,7 +184,7 @@ Create natural-looking wet surfaces using procedural textures, material roughnes
 
 Do not rely on expensive real-time reflections everywhere.
 
-## 6. REAL 3D MODELLING — IMPORTANT
+## 6. REAL 3D MODELLING - IMPORTANT
 
 Do not produce a scene consisting primarily of cubes, spheres and cylinders.
 

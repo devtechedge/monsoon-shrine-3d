@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://monsoon-shrine-3d-i2ai3rcgj-devtechedge1.vercel.app"),
   title: "MONSOON SHRINE · An imagined architectural sanctuary in the Western Ghats",
   description:
     "An original, fully procedural interactive 3D architectural diorama: a fictional monsoon-wet temple in a lush Konkan landscape. No external 3D assets.",
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
     title: "MONSOON SHRINE",
     description: "An imagined architectural sanctuary in the Western Ghats.",
     type: "website",
+    images: ["/opengraph-image"],
   },
 };
 
