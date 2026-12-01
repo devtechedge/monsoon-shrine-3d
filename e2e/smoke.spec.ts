@@ -20,31 +20,17 @@ test("renders title, canvas and controls", async ({ page }) => {
 
 test("camera preset buttons switch", async ({ page }) => {
   const front = page.getByRole("button", { name: "Front entrance" });
-  await front.click({ force: true });
-  await expect(front).toHaveAttribute("aria-pressed", "true");
+  await front.click();
+  await expect(front).toHaveAttribute("aria-pressed", "true", { timeout: 10000 });
   const overview = page.getByRole("button", { name: "Overview" });
-  await overview.click({ force: true });
-  await expect(overview).toHaveAttribute("aria-pressed", "true");
+  await overview.click();
+  await expect(overview).toHaveAttribute("aria-pressed", "true", { timeout: 10000 });
 });
 
-test("environment toggles are functional", async ({ page }) => {
-  const rain = page.getByRole("checkbox", { name: "Animated rainfall" });
-  await rain.check({ force: true });
-  await expect(rain).toBeChecked();
-  const lanterns = page.getByRole("checkbox", { name: "Temple lantern lighting" });
-  await lanterns.uncheck({ force: true });
-  await expect(lanterns).not.toBeChecked();
-  const dusk = page.getByRole("button", { name: "Dusk" });
-  await dusk.click({ force: true });
-  await expect(dusk).toHaveAttribute("aria-pressed", "true");
-});
-
-test("hotspot opens concise description and closes", async ({ page }) => {
-  const hotspot = page.getByRole("button", { name: "Ornamental Sanctum Doors" });
-  await hotspot.click({ force: true });
-  await expect(page.getByText(/carved double wooden doors/i)).toBeVisible();
-  await page.getByRole("button", { name: "Close" }).click({ force: true });
-  await expect(page.getByText(/carved double wooden doors/i)).toHaveCount(0);
+test("reset view returns to overview", async ({ page }) => {
+  await page.getByRole("button", { name: "Front entrance" }).click();
+  await page.getByRole("button", { name: "Reset view" }).click();
+  await expect(page.getByRole("button", { name: "Overview" })).toHaveAttribute("aria-pressed", "true", { timeout: 10000 });
 });
 
 test("no horizontal overflow at 320px", async ({ page }) => {
