@@ -1,0 +1,489 @@
+# PROJECT: MONSOON SHRINE — IMMERSIVE 3D ARCHITECTURAL DIORAMA
+
+## YOUR ROLE
+
+Act as a world-class 3D environment artist, architectural visualization specialist, senior Three.js/WebGL engineer, React developer, technical artist and product designer.
+
+Your assignment is to create an exceptionally detailed, visually impressive and fully interactive 3D web experience that demonstrates advanced procedural 3D modelling, spatial reasoning, material design, lighting, atmospheric effects and frontend engineering.
+
+This is a visual-quality benchmark. Do not settle for a basic demo, a collection of primitive shapes, a static illustration or a generic landing page.
+
+Think deeply about the architecture, proportions, object relationships, camera composition, rendering pipeline, performance and implementation before building.
+
+Use your maximum available reasoning effort.
+
+## 1. CREATIVE CONCEPT
+
+Project name: MONSOON SHRINE
+
+Create a richly detailed, fictional traditional coastal Indian temple situated in a lush Konkan landscape immediately after a monsoon rainfall.
+
+The scene should feel like a miniature architectural world that someone could explore from different angles.
+
+Visual direction:
+- High-end architectural visualization.
+- Stylized realism with convincing physically based materials.
+- Intricate handcrafted architectural detail.
+- Natural tropical vegetation.
+- Cinematic environmental lighting.
+- A sophisticated miniature-diorama presentation.
+- Beautifully composed, atmospheric and visually coherent.
+
+The temple must be the unquestionable centrepiece.
+
+Do not reproduce a specific real-world temple. Create an original architectural design inspired by coastal Western Indian vernacular architecture. Avoid inaccurate claims of historical authenticity.
+
+## 2. ARCHITECTURAL REQUIREMENTS
+
+Build the temple as a collection of coherently connected architectural components, not an arrangement of unrelated primitives.
+
+A. FOUNDATION AND PLINTH
+
+Create a substantial raised laterite-stone foundation.
+
+Include:
+- Several levels of stone steps.
+- A clearly defined entrance staircase.
+- Individual stone blocks with visible joints.
+- Slightly irregular edges.
+- Subtle erosion and weathering.
+- Moss growing between selected stone joints.
+- A carved entrance threshold.
+- Properly proportioned supporting walls.
+
+B. PILLARED MANDAPA
+
+Construct an open pillared hall in front of the main sanctum.
+
+Include:
+- Eight substantial carved wooden pillars.
+- Distinct pillar bases.
+- Detailed shafts with fluting and ornamental rings.
+- Decorative capitals.
+- Carved wooden brackets.
+- Connecting structural beams.
+- Ceiling rafters.
+- Visible structural depth.
+- Individual carved decorative elements.
+
+The pillars should demonstrate genuine modelling complexity. Avoid representing a detailed carved column as one plain cylinder.
+
+C. MAIN SANCTUM
+
+Construct a substantial enclosed sanctum behind the pillared hall.
+
+Include:
+- Thick stone walls.
+- Ornamental wooden double doors.
+- Recessed door panels.
+- Decorative metal hinges.
+- Carved entrance framing.
+- Small architectural windows.
+- A carefully designed roof and ornamental finial.
+
+The interior should be partially visible, with a warm, inviting glow emanating from within.
+
+Do not use a religious figure as a substitute for architectural detail.
+
+D. ROOF ARCHITECTURE
+
+The roof is a major visual feature.
+
+Include:
+- Broad, sloping terracotta-tiled roof surfaces.
+- Overhanging eaves.
+- Visible wooden rafters.
+- Repeated individually modelled or efficiently instanced roof tiles.
+- Slight variations in tile colour.
+- Subtle imperfections.
+- Decorative ridge details.
+- Proper roof intersections and geometry.
+
+Make the roof appear structurally convincing.
+
+## 3. ARCHITECTURAL MICRODETAILS
+
+Add a carefully curated collection of small elements.
+
+Examples:
+- Brass hanging bells suspended from chains.
+- Small brass oil lamps.
+- Decorative carved wooden panels.
+- Intricate door handles.
+- Stone relief patterns.
+- Small wall niches.
+- Metal finials.
+- Hanging decorative elements.
+- Tiny pots containing tropical plants.
+- A stone water vessel.
+- A traditional courtyard lamp.
+- Subtle flower petals scattered on wet stone.
+
+These details must be integrated into the environment, not randomly distributed.
+
+## 4. ENVIRONMENT AND LANDSCAPING
+
+Create an attractive tropical setting around the temple.
+
+Include:
+
+Vegetation:
+- One visually impressive large banyan tree.
+- Detailed trunk geometry.
+- Multiple branches.
+- Hanging aerial roots.
+- Dense clusters of leaves.
+- Smaller tropical trees.
+- Ferns.
+- Banana plants.
+- Moss-covered stones.
+- Ferns and vegetation growing around the foundations.
+- Ground-cover plants.
+- Small flowers.
+
+Ground:
+- Irregular stone paving.
+- Wet stone surfaces.
+- Dirt and soil around the courtyard.
+- Natural elevation variations.
+- Small stones.
+- Fallen leaves.
+- Moss and weathering.
+
+Water:
+- A small ornamental courtyard pond.
+- Natural-looking water surface.
+- Subtle reflections.
+- Stone edging.
+- A few floating leaves.
+- Gentle water ripples.
+
+Create sufficient environmental depth so the scene does not look like a temple placed on a flat, empty platform.
+
+## 5. MONSOON ATMOSPHERE
+
+The atmosphere is a central part of the visual experience.
+
+Create:
+- A cloudy post-monsoon sky.
+- Soft morning illumination.
+- Slight atmospheric haze.
+- Wet stone surfaces.
+- Reflections in puddles.
+- A gentle mist in the background.
+- Subtle warm illumination from inside the temple.
+- Contrasting cool environmental light and warm architectural lighting.
+
+Implement optional animated rainfall.
+
+Rain should be subtle and visually attractive rather than overwhelming.
+
+Use GPU-efficient particles or another performant implementation.
+
+Create natural-looking wet surfaces using procedural textures, material roughness variations and carefully designed reflections.
+
+Do not rely on expensive real-time reflections everywhere.
+
+## 6. REAL 3D MODELLING — IMPORTANT
+
+Do not produce a scene consisting primarily of cubes, spheres and cylinders.
+
+Use Three.js geometry capabilities intelligently.
+
+Consider:
+- LatheGeometry for decorative columns and turned wooden components.
+- ExtrudeGeometry for architectural ornaments.
+- ShapeGeometry for shaped panels and decorative patterns.
+- Custom BufferGeometry for bespoke architectural profiles.
+- TubeGeometry and curves for chains, roots, cables and organic structures.
+- InstancedMesh for repeated roof tiles, leaves and other repeated elements.
+- Parametric geometry for arches and ornamental structures.
+
+Create reusable components for architectural modules.
+
+Add meaningful variations to repeated elements so the world looks handcrafted.
+
+Generate procedural canvas textures where appropriate:
+- Laterite stone.
+- Weathered timber.
+- Terracotta.
+- Moss.
+- Wet courtyard surfaces.
+- Weathered metal.
+
+Use geometry and texture resolution strategically.
+
+Avoid generating hundreds of unnecessarily expensive individual objects where instancing or merged geometry is appropriate.
+
+## 7. VISUAL QUALITY AND LIGHTING
+
+The result should look like an exceptionally polished 3D architectural visualization.
+
+Pay particular attention to:
+
+- Material response to light.
+- Distinct surface roughness.
+- Subtle colour variation.
+- Natural shadow transitions.
+- Contact shadows.
+- Grounding of objects against surfaces.
+- Ambient illumination.
+- Depth and environmental atmosphere.
+- Warm/cool lighting balance.
+
+Use a carefully positioned directional light, hemisphere lighting and supplementary point lights.
+
+Implement shadow maps selectively.
+
+Use an attractive composition with a three-quarter elevated camera angle that reveals the temple entrance, side walls, roof structure, courtyard and surrounding landscaping.
+
+The temple must remain visually prominent.
+
+Do not make the camera so elevated that the architectural details disappear.
+
+## 8. INTERACTIVE EXPERIENCE
+
+This must be a genuine interactive 3D environment.
+
+Implement:
+
+1. Orbit controls with smooth damping.
+2. Zoom in and out.
+3. Pan.
+4. Reset camera position.
+5. Automated slow camera rotation.
+6. Several predefined camera views:
+   - Overview.
+   - Front entrance.
+   - Temple side.
+   - Roof and architectural detail.
+   - Courtyard and pond.
+7. Rain toggle.
+8. Temple lantern lighting toggle.
+9. Atmospheric lighting/time-of-day toggle.
+10. Architectural hotspots.
+
+Hotspots should identify important architectural elements when selected.
+
+Examples:
+- Carved Mandapa Pillars.
+- Laterite Stone Foundation.
+- Terracotta Roof.
+- Ornamental Sanctum Doors.
+- Courtyard Water Feature.
+- Ancient Banyan Tree.
+
+Hotspots should have concise accompanying descriptions.
+
+Make all interactions functional. Do not build decorative buttons that do nothing.
+
+## 9. USER INTERFACE DESIGN
+
+Design the surrounding interface to look like a premium interactive architectural exhibition.
+
+Main heading:
+MONSOON SHRINE
+
+Subtitle:
+An imagined architectural sanctuary in the Western Ghats.
+
+Use a restrained, elegant editorial aesthetic.
+
+Include:
+- Minimal top navigation.
+- An unobtrusive title.
+- A small environment descriptor.
+- A floating controls panel.
+- Camera preset buttons.
+- Environment toggles.
+- Reset-view control.
+- Small architectural hotspot labels.
+- Initial loading indicator.
+- A concise project information panel.
+
+Use attractive typography, refined spacing and an appropriate earthy visual palette.
+
+The 3D scene must occupy most of the available viewport.
+
+Do not let UI elements obscure the architectural composition.
+
+The interface must work properly on mobile devices as well as desktop.
+
+## 10. TECHNOLOGY STACK
+
+Use:
+
+- Next.js App Router.
+- React.
+- TypeScript.
+- Three.js.
+- React Three Fiber.
+- React Three Drei.
+- CSS or Tailwind CSS for the interface.
+
+Use compatible current stable package versions.
+
+Implement the 3D canvas in an appropriately structured client component.
+
+Keep the 3D scene modular.
+
+Suggested architecture:
+
+src/
+  app/
+    page.tsx
+    layout.tsx
+    globals.css
+  components/
+    scene/
+      TempleScene.tsx
+      TempleFoundation.tsx
+      Mandapa.tsx
+      TempleSanctum.tsx
+      TempleRoof.tsx
+      Pillar.tsx
+      BanyanTree.tsx
+      Courtyard.tsx
+      WaterFeature.tsx
+      RainParticles.tsx
+      Lighting.tsx
+      Environment.tsx
+    ui/
+      SceneControls.tsx
+      CameraPresets.tsx
+      ArchitectureHotspots.tsx
+      LoadingScreen.tsx
+  lib/
+    materials.ts
+    geometry.ts
+    sceneConfig.ts
+  types/
+
+Adapt this structure where necessary.
+
+## 11. PERFORMANCE REQUIREMENTS
+
+Make the experience performant and stable.
+
+- Use InstancedMesh for repeated elements.
+- Avoid unnecessary React state updates inside the animation loop.
+- Avoid excessive draw calls.
+- Limit device pixel ratio appropriately.
+- Use efficient shadows.
+- Lazy-load the 3D experience where appropriate.
+- Prevent layout shifts during initialization.
+- Provide an informative loading experience.
+- Handle WebGL initialization failures gracefully.
+- Ensure the page remains responsive.
+- Respect reduced-motion preferences where practical.
+
+Target a smooth experience on modern desktop browsers and reasonable performance on mobile devices.
+
+Do not sacrifice the visual quality of the main architectural elements merely to reduce complexity.
+
+## 12. ENGINEERING AND DEPLOYMENT
+
+This must be a functioning production-ready web application, not a code prototype.
+
+Requirements:
+- Clean TypeScript.
+- Modular components.
+- No obvious runtime errors.
+- No broken imports.
+- No placeholder sections.
+- No unfinished TODO features.
+- No non-functional controls.
+- No dependency on a paid backend.
+- No required environment variables.
+- No external 3D asset downloads.
+- No copyrighted commercial assets.
+
+Generate all core geometry and textures procedurally.
+
+Do not add unnecessary dependencies.
+
+Keep the application suitable for static-style Vercel deployment.
+
+## 13. TESTING
+
+After implementation:
+
+1. Install dependencies.
+2. Run the development server.
+3. Check the application.
+4. Run the production build.
+5. Resolve TypeScript errors.
+6. Resolve compilation errors.
+7. Test the interactive controls.
+8. Check desktop and mobile layouts.
+9. Verify the 3D scene initializes correctly.
+10. Correct any visual or structural defects identified.
+
+If browser automation or screenshot capabilities are available, inspect the rendered application rather than relying exclusively on code review.
+
+Do not claim that something has been visually tested if it has not.
+
+## 14. GITHUB AND VERCEL
+
+The intended GitHub account is:
+
+github.com/devtechedge
+
+Proposed repository name:
+
+monsoon-shrine-3d
+
+First inspect the working directory and Git status. Do not overwrite unrelated existing projects or modify other repositories.
+
+Work in a clean, dedicated project directory.
+
+Create a professional README containing:
+- Project overview.
+- Screenshots section.
+- Technology stack.
+- Main features.
+- Architecture overview.
+- Installation instructions.
+- Development commands.
+- Production build instructions.
+- Vercel deployment instructions.
+
+If GitHub CLI is authenticated, check whether devtechedge/monsoon-shrine-3d already exists.
+
+If it does not exist, create a public repository under devtechedge, initialise Git, commit the completed application and push the main branch.
+
+Never expose authentication tokens, private credentials or environment secrets.
+
+If GitHub authentication is unavailable, leave a clean local Git repository and provide the exact commands required to publish it.
+
+If Vercel CLI is already authenticated and deployment is possible, deploy the project.
+
+Otherwise, leave the repository ready for import into the Vercel dashboard and provide the exact deployment procedure.
+
+## 15. FINAL QUALITY STANDARD
+
+The final experience should have the visual impact of a high-quality 3D portfolio showcase.
+
+Someone opening the website should immediately see a richly modelled architectural world, not an unfinished development demo.
+
+The temple, pillars, doors, roof, landscaping, stone paving and water must have clearly distinguishable forms and materials.
+
+The environment should feel coherent, atmospheric and spatially convincing from multiple camera angles.
+
+Prioritise actual 3D geometry, craftsmanship and compositional quality over superficial interface effects.
+
+Do not stop after producing a plan or a project scaffold.
+
+Implement the entire application, test it, improve it and prepare it for deployment.
+
+At completion, report:
+1. What was built.
+2. The main architectural and visual features.
+3. The interactive features.
+4. The technology stack.
+5. Build and testing results.
+6. GitHub repository URL, if successfully published.
+7. Vercel deployment URL, if successfully deployed.
+8. Any remaining limitations.
+
+Begin by analysing the requirements and planning the implementation. Then execute the entire project.
